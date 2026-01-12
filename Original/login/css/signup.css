@@ -1,0 +1,265 @@
+/* -------------------- SIGNUP GENERAL -------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to top right, #A8D5BA, #F4F9F4);
+    font-family: "Lora", serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+/* -------------------- SIGNUP TEXTS -------------------- */
+h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    font-weight: 700;
+    color: #4CAF50;
+}
+
+.header-title {
+    display: flex;
+    align-items: center;
+    font-size: 28px;
+    color: #4CAF50;
+    justify-content: center;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.form-step label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.error-message {
+    font-size: 14px;
+    color: red;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+#emailError,
+#passwordError {
+    font-size: 14px;
+    color: red;
+    margin-top: -10px;
+}
+
+p {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.terms-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.terms-text a {
+    margin-left: 5px;
+}
+/* -------------------- SIGNUP PROCESS -------------------- */
+.signup-form {
+    background: #f4f7fc;
+    border-radius: 10px;
+    padding: 40px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.form-step.active {
+    display: block;
+}
+
+.form-step {
+    padding: 20px;
+    margin: 20px 0;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: none;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.birthday-container {
+    display: flex;
+    gap: 10px;
+}
+
+.birthday-container select {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.tac {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.terms-checkbox-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+}
+/* -------------------- SIGNUP IMAGES/ICONS -------------------- */
+.header-title .logo {
+    height: 40px;
+    margin-left: 15px;
+}
+
+.form-step .icon {
+    width: 20px;
+    height: 20px;
+    background-color: #4CAF50;
+    border-radius: 50%;
+    display: inline-block;
+    color: white;
+    text-align: center;
+    font-size: 12px;
+}
+/* -------------------- SIGNUP BUTTONS -------------------- */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.login-link {
+    color: #0096FF;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.login-link:hover {
+    text-decoration: underline;
+    color: #007bff;
+}
+
+input[type="checkbox"] {
+    margin-left: 8px;
+}
+
+input[type="checkbox"] {
+    margin: 0;
+}
+
+.g-recaptcha {
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    width: 100%;
+    margin-bottom: 20px;
+}
+/* -------------------- WEBSITE RESPONSIVENESS -------------------- */
+@media screen and (max-width: 768px) {
+    .header-title {
+        flex-direction: column;
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .header-title .logo {
+        margin-left: 0;
+        margin-top: 10px;
+        height: 30px;
+    }
+
+    .signup-form {
+        padding: 30px;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .form-step {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    input, select {
+        padding: 10px;
+    }
+
+    button {
+        padding: 10px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .header-title {
+        font-size: 20px;
+    }
+
+    .header-title .logo {
+        margin-left: 0;
+        height: 25px;
+    }
+
+    .signup-form {
+        padding: 20px;
+        max-width: 100%;
+    }
+
+    .form-step {
+        padding: 10px;
+    }
+
+    input, select {
+        padding: 8px;
+    }
+
+    button {
+        padding: 8px;
+    }
+}

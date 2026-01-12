@@ -1,0 +1,577 @@
+/* ==================== GLOBAL STYLES ==================== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Lora", serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+}
+/* ==================== HEADER & NAVIGATION ==================== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  color: #333;
+  padding: 5px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+header .logo-img {
+  width: 32px;
+  margin-right: 10px;
+}
+
+header .logo-text {
+  font-size: 1.6em;
+  font-family: "Lora", serif;
+  color: black;
+}
+
+.logo-link {
+  text-decoration: none;
+  color: black;
+  display: flex;
+  align-items: center;
+}
+
+.logo-link:hover {
+  color: #0096FF;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  padding: 0;
+}
+
+.nav-right {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-right li {
+  margin-right: 15px;
+}
+
+.nav-right li a {
+  color: black;
+  text-decoration: none;
+  font-size: 1.2em;
+  padding: 10px 15px;
+}
+
+.nav-right li a:hover {
+  color: #0096FF;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.profile-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  margin-left: 10px;
+}
+
+.profile-avatar:hover {
+  transform: scale(1.1);
+}
+/* ==================== HERO SECTION ==================== */
+.header-buttons-container {
+  position: relative;
+  text-align: center;
+  padding: 20px;
+  background: url('../../images/sixeyes.png') no-repeat center center;
+  background-size: cover;
+}
+
+.header-buttons-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 0;
+}
+
+.header-buttons-container h1,
+.view-buttons-container {
+  position: relative;
+  z-index: 1;
+}
+
+h1 {
+  margin-top: 0;
+  color: white;
+}
+
+.view-buttons-container {
+  margin-top: 10px;
+}
+
+.view-buttons-container button {
+  font-size: 1em;
+  padding: 10px 20px;
+  margin: 10px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #0096FF;
+  color: white;
+  border: none;
+}
+
+.view-buttons-container button:hover {
+  color: #00e1ff;
+  transition: 0.3s;
+}
+/* ==================== CALENDAR SECTION ==================== */
+.calendar-container {
+  max-width: 80%;
+  margin: 0 auto;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  background-color: #ffffff;
+}
+
+.fc-toolbar {
+  border: 1px solid #ccc;
+  margin-bottom: 10px !important;
+  padding: 10px;
+  background-color: #f8f8f8;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 150, 225, 0.5);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fc-toolbar-title {
+  margin: 0 auto;
+}
+
+.fc-event {
+  background-color: #ff6600;
+  color: white;
+}
+
+.fc-event-title {
+  font-family: 'Arial', sans-serif;
+  font-weight: bold;
+}
+
+.fc-daygrid-day:not(.fc-day-other):not(.fc-day-disabled):hover {
+  background-color: #a5e7f0 !important;
+  color: white;
+  cursor: pointer;
+}
+
+.fc .fc-timegrid-slot {
+  border-bottom: 0px;
+  height: 2.5em;
+}
+
+.fc-timegrid-slot:hover {
+  background-color: #0096FF;
+  cursor: pointer;
+}
+/* ==================== APPOINTMENT SECTIONS ==================== */
+.current-appointment-container {
+  max-width: 80%;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.current-appointment-container h2 {
+  font-size: 1.8em;
+  color: #0096FF;
+  margin-bottom: 15px;
+}
+
+.current-appointment-container p {
+  font-size: 1.2em;
+  color: #333;
+  margin: 10px 0;
+}
+
+.current-appointment-container p:only-child {
+  text-align: center;
+  margin: 0 auto;
+}
+
+.appointment-details {
+  text-align: left;
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.appointment-details p {
+  margin: 10px 0;
+  font-size: 1.1em;
+}
+
+.appointment-details strong {
+  color: #0096FF;
+}
+
+#todayAppointmentsList {
+  margin-top: 20px;
+}
+
+#todayAppointmentsList p {
+  font-size: 1.1em;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+#todayAppointmentsList .booked {
+  background-color: #ff4444;
+  color: white;
+}
+
+#todayAppointmentsList .none {
+  background-color: #0096FF;
+  color: white;
+}
+/* ==================== MODAL STYLES ==================== */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.4);
+  padding-top: 60px;
+}
+
+.modal-content {
+  background-color: #fefefe;
+  margin: 5% auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
+  border-radius: 10px;
+}
+
+.modal-content h2 {
+  text-align: center;
+  margin: 0;
+  padding: 20px 0;
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+#appointmentForm input, 
+#appointmentForm select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#appointmentForm button {
+  background-color: #0096FF;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#appointmentForm button:hover {
+  background-color: #0096FF;
+}
+
+#errorModal {
+  display: none;
+}
+
+#errorModal .modal-content {
+  width: 50%;
+  text-align: center;
+}
+
+#errorModal h2 {
+  color: #ff4444;
+  margin-bottom: 15px;
+}
+
+#errorModal p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+}
+
+#errorClose {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#errorClose:hover,
+#errorClose:focus {
+  color: black;
+}
+
+#todayModal .modal-content {
+  max-width: 400px;
+}
+
+#cancellationModal .modal-content {
+  max-width: 500px;
+  text-align: center;
+  padding: 30px;
+}
+
+#cancellationModal h2 {
+  color: #e74c3c;
+  margin-bottom: 20px;
+}
+
+#cancellationModal p {
+  margin-bottom: 15px;
+  font-size: 1.1em;
+}
+
+#cancellationReason {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  resize: vertical;
+  min-height: 100px;
+}
+
+#confirmationModal .modal-content {
+  max-width: 400px;
+  text-align: center;
+}
+/* ==================== BUTTON STYLES ==================== */
+.cancel-btn {
+  background-color: #e74c3c;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.cancel-btn:hover {
+  background-color: #c0392b;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.modal-buttons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+#cancellationModal .cancel-btn,
+#confirmCancel {
+  background-color: #e74c3c;
+  color: white;
+}
+
+#cancellationModal .cancel-btn:hover,
+#confirmCancel:hover {
+  background-color: #c0392b;
+}
+
+#cancellationModal .keep-btn,
+#dontCancel {
+  background-color: #3498db;
+  color: white;
+}
+
+#cancellationModal .keep-btn {
+  margin-top: 15px;
+}
+
+#cancellationModal .keep-btn:hover,
+#dontCancel:hover {
+  background-color: #2980b9;
+}
+/* ==================== PROFILE DROPDOWN ==================== */
+.profile-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-100%);
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  padding: 10px 0;
+  min-width: 150px;
+}
+
+.dropdown-content.show {
+  display: block;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px 20px;
+  color: #333;
+  text-decoration: none;
+  font-size: 1em;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #f9f9f9;
+  color: #0096FF;
+}
+
+.profile-avatar {
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.profile-avatar:hover {
+  transform: scale(1.1);
+}
+/* ==================== CHARACTER LIMIT ==================== */
+#charCounter {
+  font-size: 0.8em;
+  color: #666;
+  text-align: right;
+  margin-top: -15px;
+  margin-bottom: 10px;
+}
+
+#cancelCharCounter {
+  font-size: 0.8em;
+  color: #666;
+  text-align: right;
+  margin-top: -15px;
+  margin-bottom: 10px;
+}
+/* ==================== RESPONSIVE STYLES ==================== */
+@media (max-width: 768px) {
+  header {
+      flex-direction: column;
+      padding: 10px;
+  }
+
+  nav {
+      width: 100%;
+      justify-content: space-between;
+      margin-top: 10px;
+  }
+
+  .calendar-container, .current-appointment-container {
+      max-width: 95%;
+      padding: 10px;
+  }
+
+  .fc-toolbar {
+      flex-direction: column;
+      align-items: flex-start;
+  }
+
+  .fc-toolbar-title {
+      margin: 10px 0;
+  }
+
+  .header-buttons-container h1 {
+      font-size: 1.5em;
+  }
+}
+/* ====== Appointment Details Text Wrapping ====== */
+.appointment-details {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  max-width: 100%;
+}
+
+.appointment-details p {
+  word-break: break-word;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.appointment-details p:hover {
+  overflow: visible;
+  white-space: normal;
+  line-clamp: unset;
+  display: block;
+}
+
+@media (max-width: 480px) {
+  .appointment-details {
+    padding: 10px;
+  }
+  
+  .appointment-details p {
+    font-size: 1em;
+    margin: 8px 0;
+    line-clamp: 2;
+  }
+}

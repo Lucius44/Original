@@ -1,0 +1,376 @@
+/* ===================== BASE STYLES ===================== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Lora", serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+}
+/* ===================== HEADER & NAVIGATION ===================== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.logo-img {
+  width: 32px;
+  margin-right: 10px;
+}
+
+.logo-text {
+  font-size: 1.6em;
+  color: black;
+}
+
+.logo-link {
+  text-decoration: none;
+  color: black;
+  display: flex;
+  align-items: center;
+  transition: color 0.3s ease;
+}
+
+.logo-link:hover {
+  color: rgb(55, 125, 10);
+}
+
+.nav-links {
+  list-style-type: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  margin: 0 10px;
+}
+
+.nav-links li a {
+  color: black;
+  text-decoration: none;
+  font-size: 1.1em;
+  padding: 10px 15px;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: rgb(55, 125, 10);
+}
+
+.desktop-avatar {
+  position: relative;
+}
+
+.profile-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.profile-avatar:hover {
+  transform: scale(1.1);
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-100%);
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  padding: 10px 0;
+  min-width: 150px;
+}
+
+.dropdown-menu.active {
+  display: block;
+}
+
+.dropdown-menu li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 20px;
+  color: #333;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.dropdown-menu li a:hover {
+  background-color: #f9f9f9;
+  color: rgb(55, 125, 10);
+}
+
+.mobile-dropdown {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger .line {
+  width: 25px;
+  height: 3px;
+  background-color: #333;
+  margin: 4px 0;
+  transition: all 0.3s ease;
+}
+/* ===================== PROFILE SECTION ===================== */
+#profile-section {
+  padding: 50px 20px;
+  background-color: #f9f9f9;
+}
+
+.profile-container {
+  background-color: #fff;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.profile-container h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.profile-info {
+  background-color: #f1f8e9;
+  padding: 20px;
+  border-radius: 6px;
+  margin: 0 auto;
+  max-width: 400px;
+  text-align: left;
+}
+
+.profile-info p {
+  font-size: 1.1em;
+  color: #666;
+  line-height: 1.8;
+  margin: 10px 0;
+  padding: 5px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.profile-info p:last-child {
+  border-bottom: none;
+}
+
+.profile-info strong {
+  color: #2e7d32;
+  min-width: 120px;
+  display: inline-block;
+}
+/* ====== Table Styles ====== */
+.appointment-history-container {
+  background-color: #fff;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  padding: 30px;
+  margin: 30px auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+}
+
+.appointment-history-container h2 {
+  font-size: 1.8em;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+  border-bottom: 2px solid #4CAF50;
+  padding-bottom: 10px;
+}
+
+.appointment-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.appointment-table th {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+.appointment-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  word-break: break-word;
+}
+
+.appointment-table tr:hover {
+  background-color: #f5f5f5;
+}
+
+.status-completed {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.status-no-show {
+  color: #e53935;
+  font-weight: bold;
+}
+
+.no-appointments {
+  text-align: center;
+  font-style: italic;
+  color: #666;
+  padding: 20px;
+}
+/* ===================== FOOTER ===================== */
+footer {
+  background-color: #ffffff;
+  color: #000000;
+  text-align: center;
+  padding: 20px 0;
+  position: relative;
+}
+
+footer p {
+  font-size: 14px;
+  margin: 0;
+}
+
+footer::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+  background-color: #4CAF50;
+}
+/* ===================== RESPONSIVE STYLES ===================== */
+@media screen and (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    margin: 0;
+    text-align: center;
+  }
+
+  .nav-links li a {
+    padding: 10px 20px;
+    display: block;
+  }
+
+  .desktop-avatar {
+    display: none;
+  }
+
+  .mobile-dropdown {
+    display: block;
+  }
+
+  .dropdown-menu {
+    display: none !important;
+  }
+
+  .profile-container {
+    padding: 25px;
+  }
+
+  .profile-container h2 {
+    font-size: 1.8em;
+  }
+
+  .profile-info p {
+    font-size: 1em;
+  }
+
+  /* Responsive Table Styles */
+  .appointment-history-container {
+    padding: 20px;
+    margin: 20px auto;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .appointment-table {
+    min-width: 600px;
+  }
+
+  .appointment-table th,
+  .appointment-table td {
+    min-width: 120px;
+    max-width: 200px;
+    white-space: normal;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .profile-container {
+    padding: 20px;
+    width: 90%;
+  }
+
+  .profile-container h2 {
+    font-size: 1.5em;
+  }
+
+  /* Responsive Table Styles */
+  .appointment-table {
+    min-width: 100%;
+  }
+
+  .appointment-table th,
+  .appointment-table td {
+    padding: 8px;
+    font-size: 0.9em;
+    min-width: 80px;
+  }
+}
